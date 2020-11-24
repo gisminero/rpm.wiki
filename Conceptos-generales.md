@@ -26,5 +26,9 @@ Algunas caracteristicas:
 * Bestselling Module for 10+ Years
 * Support and Community
 
+
+https://www.dnndev.com/Products/XModPro
+
+
 ## Que relacion tiene dnn con xmood-pro
 XMod-Pro es un modulo que se instala en DNN. Siendo
