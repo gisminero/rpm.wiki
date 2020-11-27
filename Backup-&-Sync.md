@@ -1,7 +1,7 @@
 ## Lista de directorios desestimados
 ## .gitignore
 Referencia a la herramienta para backup de bd [link](https://docs.microsoft.com/en-us/sql/tools/bcp-utility?redirectedfrom=MSDN&view=sql-server-ver15)
-bcp "dbo.EventLog" out c:\data\copia.txt -S "DESKTOP-BRKRA5N\SQLEXPRESS" -d DNNBD -U "AQA" -P"Pnud8426"  -c  -T
+bcp "dbo.EventLog" out c:\data\copia.txt -S "DESKTOP-BRKRA5N\SQLEXPRESS" -d DNNBD -U "" -P ""  -c  -T
 ## Path genreal<br>
 ├───admin // uso interno <br>
 │   ├───Containers<br>
