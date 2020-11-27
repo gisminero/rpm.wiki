@@ -2,9 +2,8 @@
 * /images
 * /js
 
-
 Path genreal<br>
-├───admin // uso interno <br>
+├───admin // uso interno <br><br>
 │   ├───Containers<br>
 │   ├───Menus<br>
 │   │   ├───DNNActions<br>
@@ -27,7 +26,7 @@ Path genreal<br>
 ├───App_Browsers //Uso interno<br>
 ├───App_Data<br>
 │   ├───ClientDependency<br>
-│   ├───**ExportImport**  //Importante<br>
+│   ├───**ExportImport**  //Importante-------------------------<br>
 │   │   └───2020-10-27_21-00-42<br>
 │   ├───ExtensionPackages<br>
 │   ├───FipsCompilanceAssemblies<br>
@@ -73,11 +72,11 @@ Path genreal<br>
 │   ├───RazorModules<br>
 │   ├───SiteExportImport<br>
 │   ├───SocialGroups<br>
-│   └───**XModPro** //Importante<br>
+│   └───**XModPro** //Importante-------------------------<br>
 │       ├───App_LocalResources<br>
 │       ├───help<br>
 │       ├───images<br>
-│       ├───**plugins** //Importante<br>
+│       ├───**plugins** //Importante-------------------------<br>
 │       │   └───passwordstrength<br>
 │       ├───scripts<br>
 │       └───styles<br>
@@ -95,9 +94,9 @@ Path genreal<br>
 ├───js //uso interno<br>
 │   └───Debug<br>
 ├───Licenses<br>
-├───**plugins** //Importante<br>
+├───**plugins** //Importante-------------------------<br>
 │   └───passwordstrength<br>
-├───**Portals** //Importante<br>
+├───**Portals** //Importante-------------------------<br>
 │   ├───0<br>
 │   │   ├───Images<br>
 │   │   ├───Templates<br>
