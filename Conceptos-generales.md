@@ -33,6 +33,11 @@ https://www.dnndev.com/Products/XModPro
 ## Que relacion tiene dnn con xmood-pro
 XMod-Pro es un modulo que se instala en DNN, siendo a su vez DNN una pagina que se accede desde IIS.
 
+## Conceptos Importantes
+Las soluciones XMod Pro constan de dos componentes fundamentales: **formularios** y **plantillas**. Los formularios se utilizan para agregar y editar datos, mientras que las plantillas se utilizan para mostrar datos. Si bien los formularios y las plantillas generalmente funcionan con los mismos datos, no hay reglas en XMod Pro que requieran que ese sea el caso. Es posible utilizar un formulario y una plantilla en la misma instancia de módulo que operan con datos distintos, aunque la mayoría de las veces estarán vinculados.
+### Feeds
+### Mangager SQL
+### Tokens
 
 ## Entiendo la granularidad
 Si ordenamos de mayor a menor granularidad sería así:
