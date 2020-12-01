@@ -32,3 +32,17 @@ https://www.dnndev.com/Products/XModPro
 
 ## Que relacion tiene dnn con xmood-pro
 XMod-Pro es un modulo que se instala en DNN. Siendo
+
+
+## Entiendo la granularidad
+Si ordenamos de mayor a menor granularidad sería así:
+* Sitio
+* Paginas
+* Modulos en general
+* Modulos XmodPro
+* Templates
+* Form
+* 1 Bloque CSS
+* 2 Bloque de formularios
+* 3 Bloque JS o jquery
+* Cada bloque esta formado por tags html o tags del propio módulo
