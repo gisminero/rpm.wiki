@@ -31,7 +31,7 @@ https://www.dnndev.com/Products/XModPro
 
 
 ## Que relacion tiene dnn con xmood-pro
-XMod-Pro es un modulo que se instala en DNN. Siendo
+XMod-Pro es un modulo que se instala en DNN, siendo a su vez DNN una pagina que se accede desde IIS.
 
 
 ## Entiendo la granularidad
