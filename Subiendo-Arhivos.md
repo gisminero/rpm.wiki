@@ -13,13 +13,13 @@ Xfile es un modulo que permite subir archivos al servidor, para ello se debe des
 ## Paso 3 - Instalar el modulo Xmod 
 ---Imagenes
 
-![paso 3 - 1](https://ibb.co/LRCxBC0)
-![Paso 3 - 2](https://drive.google.com/file/d/1QUjisEjvx5Jr394cwbBHErzDpeHH2nzh/view?usp=sharing)
-![Paso 3 - 3](https://drive.google.com/file/d/1p3kasw1BRt5DVX-xz8kF0ZhLsyhQLk3P/view?usp=sharing)
-![paso 3 -4](https://drive.google.com/file/d/1BDi7GyaXkd6fCcyZ3i2NM2gaPKUrSu4o/view?usp=sharing)
-![Paso 3 - 5](https://drive.google.com/file/d/1_839Z_Dw9wDRw7gBZMOK0TMQi2E31UcX/view?usp=sharing)
-![Paso 3 - 6](https://drive.google.com/file/d/17nPTR_7uIcnFhUqUadV-ghv6iXTGmsIh/view?usp=sharing)
-![Paso 3 -7 ](https://drive.google.com/file/d/1R914EtRw9UnOqF0cfPsJ_Hc6yRX9Mvtt/view)
+![paso 3 - 1](https://raw.githubusercontent.com/gisminero/rpm/diegoc/imagenesWiki/instalando%20xile%201.png)
+![Paso 3 - 2](https://raw.githubusercontent.com/gisminero/rpm/diegoc/imagenesWiki/instalando%20xile%202.png)
+![Paso 3 - 3](https://raw.githubusercontent.com/gisminero/rpm/diegoc/imagenesWiki/instalando%20xile%203.png)
+![paso 3 -4](https://raw.githubusercontent.com/gisminero/rpm/diegoc/imagenesWiki/instalando%20xile%204.png)
+![Paso 3 - 5](https://raw.githubusercontent.com/gisminero/rpm/diegoc/imagenesWiki/instalando%20xile%205.png)
+![Paso 3 - 6](https://raw.githubusercontent.com/gisminero/rpm/diegoc/imagenesWiki/instalando%20xile%206.png)
+![Paso 3 -7 ](https://raw.githubusercontent.com/gisminero/rpm/diegoc/imagenesWiki/instalando%20xile%207.png)
 ## Paso 4 - Modificar web.config
 Ahora se debe agregar las siguientes lineas de codigo al archivo modificado en el paso 1
 `<resizer>
