@@ -27,3 +27,16 @@ Ahora se debe agregar las siguientes lineas de codigo al archivo modificado en e
       <remove name="SizeLimiting" />
     </plugins>
   </resizer>`
+
+ESTO ESTA SIN TERMINAR
+
+## Paso 5 - Definir RMG
+Es necesario agregar este codigo: `<register tagprefix="rmg" namespace="reflect.xile" assembly="reflect.xile" />` arriba de la etiqueta `<AddForm>`. Para hacer esto es recomendable abrir el archivo del form desde el Form Contorller de XmodPro, dado que este te renderiza las etiquetas `<AddForm>` no siendo este el caso de los editores de texto.
+
+## Paso 6 - Deifnir las propiedades de la tag de imagen
+Para esto se puede seguir este [link](https://discoverxmodpro.com/Book/Chapter/Implementing-File-Uploads#Seller_Profile). O guiarse por esta imagen:
+![Propiedades de imagen](https://raw.githubusercontent.com/gisminero/rpm/diegoc/imagenesWiki/instalando%20xile%208.png)
+
+
+
+
